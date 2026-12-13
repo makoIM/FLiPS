@@ -1,0 +1,148 @@
+FLiPS — Credits and third-party resources
+=========================================
+
+Paper
+-----
+Makoto Imamura, Hiroshi Dozono, Nobuaki Tanaka, and Toshiyuki Kuriyama.
+Flexible-Length, Dimensionless Time Series Segmentation with Controllable
+Change Semantics. KDD 2027.
+https://doi.org/10.1145/3862868.3871197
+Supported by JSPS KAKENHI Grant Number 26K02919.
+
+1. Benchmark datasets and acquisition sources
+--------------------------------------------
+UTSA (dataset name in the code: FLOSS)
+  UCR Time Series Semantic Segmentation Archive.
+  https://www.cs.ucr.edu/~eamonn/FLOSS/
+  Shaghayegh Gharghabi, Chin-Chia Michael Yeh, Yifei Ding, Wei Ding,
+  Paul Hibbing, Samuel LaMunion, Andrew Kaplan, Scott E. Crouter and
+  Eamonn J. Keogh. 2019. Domain agnostic online semantic segmentation
+  for multi-dimensional time series. Data Mining and Knowledge Discovery,
+  33(1), 96–130.
+  Obtain the source archive from its provider and observe its applicable
+  terms. The original archive is not distributed in this package.
+
+TSSB (dataset name in the code: UCR)
+  https://github.com/ermshaua/time-series-segmentation-benchmark
+  Reference commit: e0c7a1f6cee6874e60cbacd3b8601f2de259606e.
+  Arik Ermshaus, Patrick Schäfer, and Ulf Leser. 2023.
+  ClaSP: Parameter-Free Time Series Segmentation.
+  Data Mining and Knowledge Discovery, 37(5), 1262–1300.
+  The repository uses the BSD 3-Clause license; see
+  LICENSES/TSSB-BSD-3-Clause.txt. The underlying UEA/UCR datasets
+  may have their own terms. A repository software license does not by
+  itself establish a redistribution right for every underlying signal.
+
+MHEALTH (mHealth)
+  Banos, O., Garcia, R., & Saez, A. (2014). MHEALTH [Dataset].
+  UCI Machine Learning Repository. https://doi.org/10.24432/C5TW22
+  https://archive.ics.uci.edu/dataset/319/mhealth+dataset
+  Source license: Creative Commons Attribution 4.0 International.
+  https://creativecommons.org/licenses/by/4.0/
+
+MIT-BIH Arrhythmia Database (MIT-BIH-Arr)
+  Moody, G., & Mark, R. (2005). MIT-BIH Arrhythmia Database
+  (version 1.0.0). PhysioNet. https://doi.org/10.13026/C2F305
+  https://physionet.org/content/mitdb/1.0.0/
+  Moody GB, Mark RG. The impact of the MIT-BIH Arrhythmia Database.
+  IEEE Engineering in Medicine and Biology, 20(3), 45–50, 2001.
+  Source license: Open Data Commons Attribution License v1.0.
+
+MIT-BIH Malignant Ventricular Ectopy Database (MIT-BIH-VE)
+  Albrecht, P., Moody, G., & Mark, R. (1999).
+  MIT-BIH Malignant Ventricular Ectopy Database (version 1.0.0).
+  PhysioNet. https://doi.org/10.13026/C22P44
+  https://physionet.org/content/vfdb/1.0.0/
+  Greenwald SD. Development and analysis of a ventricular fibrillation
+  detector. M.S. thesis, MIT, 1986.
+  Source license: Open Data Commons Attribution License v1.0.
+  See the PhysioNet resource pages for the requested platform citation
+  and full terms: https://opendatacommons.org/licenses/by/1-0/
+
+2. Evaluation protocols and third-party software
+------------------------------------------------
+ClaSS supporting repository
+  Arik Ermshaus, Patrick Schäfer, and Ulf Leser. 2024.
+  Raising the ClaSS of Streaming Time Series Segmentation.
+  Proceedings of the VLDB Endowment, 17(8), 1953–1966.
+  https://doi.org/10.14778/3659437.3659450
+  https://github.com/ermshaua/classification-score-stream
+  Copyright (c) 2022, Arik Ermshaus. BSD 3-Clause.
+  See LICENSES/ClaSS-BSD-3-Clause.txt.
+  The physiological data acquisition program adapts the dataset-creation
+  notebooks. The benchmark protocol and archived baseline results
+  draw on these evaluation materials. See the paper for the comparison
+  settings and the sources of the reported results.
+
+Evaluation metrics
+  src/f_measure_ts.m and src/covering_ts.m are MATLAB ports of the
+  Python evaluation metrics attributed to G. J. J. van den Burg.
+  Copyright 2020 The Alan Turing Institute.
+  https://github.com/alan-turing-institute/TCPDBench
+  MIT license. The original copyright and license notice are retained
+  in LICENSES/TCPDBench-MIT.txt.
+  G. J. J. van den Burg and C. K. I. Williams. 2020.
+  An Evaluation of Change Point Detection Algorithms.
+  https://arxiv.org/abs/2003.06222
+
+Baseline implementations
+  The baseline evaluation follows the implementations identified in the
+  paper and the ClaSS materials, with AutoPlait and PELT as exceptions:
+  - AutoPlait: authors' C implementation.
+    https://www.dm.sanken.osaka-u.ac.jp/~yasuko/software.html
+    Yasuko Matsubara, Yasushi Sakurai, and Christos Faloutsos. 2014.
+    Automatic Mining of Co-Evolving Time Sequences. SIGMOD, 193–204.
+  - PELT: ruptures library.
+    https://centre-borelli.github.io/ruptures-docs/
+    Charles Truong, Laurent Oudre, and Nicolas Vayatis. 2020.
+    ruptures: Change point detection in Python. JOSS 5(48), 1048.
+    https://doi.org/10.21105/joss.01048
+  - Other baseline software and its credits are listed by the ClaSS
+    repository. The archived baseline CSVs are evaluation evidence;
+    the baseline software itself is not bundled as a runnable suite.
+
+3. FLiPS-specific materials and derived data
+--------------------------------------------
+The original FLiPS software is released under the MIT License
+(see LICENSE), subject to the third-party notices listed above.
+
+The author-generated synthetic controllability benchmark, original
+experimental results and original supporting illustrations and
+documentation are released under the Creative Commons Attribution 4.0
+International License (CC BY 4.0).
+See LICENSES/CC-BY-4.0.txt and
+https://creativecommons.org/licenses/by/4.0/.
+For attribution, cite the FLiPS paper identified above and the relevant
+version of the released materials.
+
+These licenses apply only to rights held by the FLiPS copyright holders.
+Third-party materials, including third-party data, metadata, archived
+baseline outputs and third-party content within figures and documentation,
+remain subject to their respective licenses and applicable source-data terms.
+
+The original downloaded data and locally generated copies are kept
+outside the distributed package. For the noise experiments, the package
+provides additive differences, numerical rounding corrections and
+associated reconstruction and verification metadata in noise_delta/.
+Users obtain the original signals separately and reconstruct the archived
+noisy signals locally. The noise differences and rounding corrections
+remain subject to applicable source-data terms and are outside the scope
+of the MIT and CC BY 4.0 grants for original FLiPS materials.
+
+Reference metadata for physiological datasets
+  The files in src_prepareData/reference_metadata/ contain series
+  identifiers, evaluation settings and change-point annotations derived
+  from the MHEALTH and MIT-BIH datasets following the ClaSS evaluation
+  protocol. They verify that locally acquired and preprocessed datasets
+  match the experimental inputs used in the FLiPS paper.
+  The MHEALTH-derived metadata are subject to the source CC BY 4.0
+  terms, and the MIT-BIH-derived metadata to the applicable Open Data
+  Commons Attribution License v1.0 and other source-data terms.
+  See Section 1 for the dataset citations and license links, and
+  Section 2 for the ClaSS protocol attribution. The original
+  physiological signal recordings are obtained separately from their
+  respective providers.
+
+The paper and accompanying supplementary document retain the rights
+and license notices indicated in those documents. Cite the FLiPS paper
+and the source datasets and software used in your work.

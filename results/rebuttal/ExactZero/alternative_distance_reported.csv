@@ -1,0 +1,3 @@
+dataset,ground_truth,distance,n_series,reported_mean_F1,reported_mean_Coverage,reported_selected_cross_amplitude_NN_pairs_with_exact_zero_Dshape
+Amplitude-only,Attribute-based GT,Multiplicative amplitude-aware,13,0.615,0.532,3091
+Amplitude-only,Attribute-based GT,Alternative amplitude-aware: exp(Dshape)*wf-1,13,1,0.995,0

@@ -1,0 +1,5 @@
+Original source archives used for delta extraction (2026-12-02)
+83013803203ce47e96e2dcbba3b858f762299441c64425c877921f41120a3d4b  datasets_seg.zip
+0eb619314d0c4b833bcf99bebc32e0d49a5f1d3d75b521929b5361a47f24fd99  time-series-segmentation-benchmark-main.zip
+
+TSSB repository commit: e0c7a1f6cee6874e60cbacd3b8601f2de259606e

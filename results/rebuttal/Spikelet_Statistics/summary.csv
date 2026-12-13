@@ -1,0 +1,3 @@
+benchmark,n_series,n_samples_total,mean_series_length,n_representative_spikelets_with_recorded_nn_total,mean_representative_spikelets_with_recorded_nn,rounded_mean
+FLOSS,32,422320,13197.5,35998,1124.9375,1125
+UCR,75,359497,4793.29333333,48576,647.68,648

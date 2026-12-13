@@ -1,0 +1,5 @@
+benchmark,data_id,name,original_ts_length,original_margin,provenance
+FLOSS,25,SimpleSynthetic,8001,80,retained 2026-10-02 W2 audit record (series IDs); mapped using archived noise-free FLiPS.csv row order
+UCR,24,EOGVerticalSignal,8014,80,retained 2026-10-02 W2 audit record (series IDs); mapped using archived noise-free FLiPS.csv row order
+UCR,33,Haptics,5868,58,retained 2026-10-02 W2 audit record (series IDs); mapped using archived noise-free FLiPS.csv row order
+UCR,41,Mallat,3968,39,retained 2026-10-02 W2 audit record (series IDs); mapped using archived noise-free FLiPS.csv row order

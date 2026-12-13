@@ -1,0 +1,16 @@
+dataset,configuration,series,mean_f1,mean_coverage,source
+mHealth,AmplitudeOnly,90,0.570522222,0.425722222,results/rebuttal/AttributeWise/mHealth/AmplitudeOnly/FLiPS.csv
+mHealth,ComplexityOnly,90,0.568066667,0.421133333,results/rebuttal/AttributeWise/mHealth/ComplexityOnly/FLiPS.csv
+mHealth,AllAttributes,90,0.610844444,0.4666,results/rebuttal/AttributeWise/mHealth/AllAttributes/FLiPS.csv
+mHealth,DurationOnly,90,0.564911111,0.4151,results/rebuttal/AttributeWise/mHealth/DurationOnly/FLiPS.csv
+mHealth,ShapeOnly,90,0.520622222,0.377544444,results/rebuttal/AttributeWise/mHealth/ShapeOnly/FLiPS.csv
+MIT-BIH-Arr,AmplitudeOnly,96,0.396145833,0.484802083,results/rebuttal/AttributeWise/MIT-BIH-Arr/AmplitudeOnly/FLiPS.csv
+MIT-BIH-Arr,ComplexityOnly,96,0.395083333,0.486979167,results/rebuttal/AttributeWise/MIT-BIH-Arr/ComplexityOnly/FLiPS.csv
+MIT-BIH-Arr,AllAttributes,96,0.3796875,0.4663125,results/rebuttal/AttributeWise/MIT-BIH-Arr/AllAttributes/FLiPS.csv
+MIT-BIH-Arr,DurationOnly,96,0.400458333,0.489635417,results/rebuttal/AttributeWise/MIT-BIH-Arr/DurationOnly/FLiPS.csv
+MIT-BIH-Arr,ShapeOnly,96,0.417520833,0.498135417,results/rebuttal/AttributeWise/MIT-BIH-Arr/ShapeOnly/FLiPS.csv
+MIT-BIH-VE,AmplitudeOnly,22,0.315318182,0.420227273,results/rebuttal/AttributeWise/MIT-BIH-VE/AmplitudeOnly/FLiPS.csv
+MIT-BIH-VE,ComplexityOnly,22,0.319272727,0.432954545,results/rebuttal/AttributeWise/MIT-BIH-VE/ComplexityOnly/FLiPS.csv
+MIT-BIH-VE,AllAttributes,22,0.315454545,0.455681818,results/rebuttal/AttributeWise/MIT-BIH-VE/AllAttributes/FLiPS.csv
+MIT-BIH-VE,DurationOnly,22,0.288590909,0.420590909,results/rebuttal/AttributeWise/MIT-BIH-VE/DurationOnly/FLiPS.csv
+MIT-BIH-VE,ShapeOnly,22,0.269136364,0.393590909,results/rebuttal/AttributeWise/MIT-BIH-VE/ShapeOnly/FLiPS.csv

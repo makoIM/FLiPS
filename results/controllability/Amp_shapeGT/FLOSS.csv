@@ -1,0 +1,235 @@
+name,true_cps,found_cps,ts_length,margin,alpha,f1_score,covering_score,RunTime
+ampVarSupport_001_Single01_C3_bumpToWarp_random_s01,[5355],[10754],11284,112,0.5,0.5,0.488,9.243149999999977
+ampVarSupport_002_Single01_C3_bumpToWarp_random_s02,[6209],[10956],11872,118,0.5,0.5,0.487,10.02865999999992
+ampVarSupport_003_Single01_C3_bumpToWarp_random_s03,[5697],"[10497, 10660]",11527,115,0.5,0.4,0.479,9.58596999999999
+ampVarSupport_004_Single01_C3_blendToBump_random_s01,[5803],"[10425, 10587, 10667]",11968,119,0.5,0.333,0.469,10.212599999999949
+ampVarSupport_005_Single01_C3_blendToBump_random_s02,[5924],"[10379, 10495, 10714]",12016,120,0.5,0.333,0.469,10.241819999999942
+ampVarSupport_006_Single01_C3_blendToBump_random_s03,[5881],[9946],11633,116,0.5,0.5,0.472,3.2326800000000038
+ampVarSupport_007_Single01_C3_warpToBlend_random_s01,[5584],[],11051,110,0.5,0.667,0.5,2.4599000000000015
+ampVarSupport_008_Single01_C3_warpToBlend_random_s02,[5708],"[10074, 10138, 10348, 11119, 11501]",11642,116,0.5,0.25,0.469,3.283759999999995
+ampVarSupport_009_Single01_C3_warpToBlend_random_s03,[5818],[],11636,116,0.5,0.667,0.5,3.2549100000000064
+ampVarSupport_010_Single01_C3_bumpToWarp_continuous_s01,[5155],[10133],11500,115,0.5,0.5,0.467,3.070319999999998
+ampVarSupport_011_Single01_C3_bumpToWarp_continuous_s02,[5190],[],11529,115,0.5,0.667,0.505,3.1497299999999804
+ampVarSupport_012_Single01_C3_bumpToWarp_continuous_s03,[5276],"[10020, 11219]",11549,115,0.5,0.4,0.464,3.1721999999999873
+ampVarSupport_013_Single01_C3_blendToBump_continuous_s01,[5182],"[10595, 10731, 11218]",11520,115,0.5,0.333,0.479,3.1647299999999934
+ampVarSupport_014_Single01_C3_blendToBump_continuous_s02,[5233],[],11527,115,0.5,0.667,0.504,3.208099999999998
+ampVarSupport_015_Single01_C3_blendToBump_continuous_s03,[5159],"[10135, 10650]",11523,115,0.5,0.4,0.466,3.138689999999989
+ampVarSupport_016_Single01_C3_warpToBlend_continuous_s01,[5170],"[10897, 11443]",11518,115,0.5,0.4,0.487,3.152219999999995
+ampVarSupport_017_Single01_C3_warpToBlend_continuous_s02,[5150],[],11520,115,0.5,0.667,0.506,3.110009999999988
+ampVarSupport_018_Single01_C3_warpToBlend_continuous_s03,[5164],[],11518,115,0.5,0.667,0.505,3.1576199999999917
+ampVarSupport_019_Single02_C3_bumpToWarp_random_s01,[5894],[],11759,117,0.5,0.667,0.5,3.479589999999997
+ampVarSupport_020_Single02_C3_bumpToWarp_random_s02,[6029],[],11713,117,0.5,0.667,0.5,3.397459999999998
+ampVarSupport_021_Single02_C3_bumpToWarp_random_s03,[6191],[],11487,114,0.5,0.667,0.503,3.0703299999999865
+ampVarSupport_022_Single02_C3_blendToBump_random_s01,[5993],[],11291,112,0.5,0.667,0.502,2.835129999999996
+ampVarSupport_023_Single02_C3_blendToBump_random_s02,[5841],[],11351,113,0.5,0.667,0.5,2.909530000000001
+ampVarSupport_024_Single02_C3_blendToBump_random_s03,[5595],[],11509,115,0.5,0.667,0.5,3.1739199999999905
+ampVarSupport_025_Single02_C3_warpToBlend_random_s01,[6093],[],11702,117,0.5,0.667,0.501,3.429789999999999
+ampVarSupport_026_Single02_C3_warpToBlend_random_s02,[6159],[],12122,121,0.5,0.667,0.5,4.031559999999993
+ampVarSupport_027_Single02_C3_warpToBlend_random_s03,[5430],[10933],11071,110,0.5,0.5,0.497,2.544960000000001
+ampVarSupport_028_Single02_C3_bumpToWarp_continuous_s01,[5110],[],11502,115,0.5,0.667,0.506,3.1807999999999916
+ampVarSupport_029_Single02_C3_bumpToWarp_continuous_s02,[5254],[],11538,115,0.5,0.667,0.504,3.208389999999989
+ampVarSupport_030_Single02_C3_bumpToWarp_continuous_s03,[5228],[],11513,115,0.5,0.667,0.504,3.1804199999999883
+ampVarSupport_031_Single02_C3_blendToBump_continuous_s01,[5282],[],11506,115,0.5,0.667,0.503,3.1588999999999947
+ampVarSupport_032_Single02_C3_blendToBump_continuous_s02,[5113],[],11516,115,0.5,0.667,0.506,3.1294199999999828
+ampVarSupport_033_Single02_C3_blendToBump_continuous_s03,[5237],[],11523,115,0.5,0.667,0.504,3.1225299999999856
+ampVarSupport_034_Single02_C3_warpToBlend_continuous_s01,[5173],[],11527,115,0.5,0.667,0.505,3.1492699999999982
+ampVarSupport_035_Single02_C3_warpToBlend_continuous_s02,[5150],[],11512,115,0.5,0.667,0.506,3.131059999999998
+ampVarSupport_036_Single02_C3_warpToBlend_continuous_s03,[5228],[],11534,115,0.5,0.667,0.504,3.2246599999999974
+ampVarSupport_037_Single03_C3_bumpToWarp_random_s01,[5734],[],11560,115,0.5,0.667,0.5,3.2452199999999825
+ampVarSupport_038_Single03_C3_bumpToWarp_random_s02,[5552],[10867],11831,118,0.5,0.5,0.478,3.5964699999999867
+ampVarSupport_039_Single03_C3_bumpToWarp_random_s03,[5825],[],11808,118,0.5,0.667,0.5,3.594179999999983
+ampVarSupport_040_Single03_C3_blendToBump_random_s01,[5818],[10874],11759,117,0.5,0.5,0.482,3.5840499999999875
+ampVarSupport_041_Single03_C3_blendToBump_random_s02,[5389],[10517],11345,113,0.5,0.5,0.481,2.9860399999999983
+ampVarSupport_042_Single03_C3_blendToBump_random_s03,[5992],[],11352,113,0.5,0.667,0.502,2.94037999999999
+ampVarSupport_043_Single03_C3_warpToBlend_random_s01,[5689],[],11102,111,0.5,0.667,0.5,2.594779999999987
+ampVarSupport_044_Single03_C3_warpToBlend_random_s02,[5714],[10531],11800,118,0.5,0.5,0.473,3.6104399999999797
+ampVarSupport_045_Single03_C3_warpToBlend_random_s03,[6072],[],11887,118,0.5,0.667,0.5,3.7145499999999774
+ampVarSupport_046_Single03_C3_bumpToWarp_continuous_s01,[5173],[],11509,115,0.5,0.667,0.505,3.205549999999974
+ampVarSupport_047_Single03_C3_bumpToWarp_continuous_s02,[5207],[],11514,115,0.5,0.667,0.505,3.1779299999999933
+ampVarSupport_048_Single03_C3_bumpToWarp_continuous_s03,[5269],[],11541,115,0.5,0.667,0.504,3.1663000000000037
+ampVarSupport_049_Single03_C3_blendToBump_continuous_s01,[5255],[],11512,115,0.5,0.667,0.504,3.1495199999999817
+ampVarSupport_050_Single03_C3_blendToBump_continuous_s02,[5261],[],11527,115,0.5,0.667,0.504,3.175609999999989
+ampVarSupport_051_Single03_C3_blendToBump_continuous_s03,[5236],[],11523,115,0.5,0.667,0.504,3.1952999999999787
+ampVarSupport_052_Single03_C3_warpToBlend_continuous_s01,[5147],[],11528,115,0.5,0.667,0.506,3.1584999999999983
+ampVarSupport_053_Single03_C3_warpToBlend_continuous_s02,[5093],[],11507,115,0.5,0.667,0.507,3.1960299999999933
+ampVarSupport_054_Single03_C3_warpToBlend_continuous_s03,[5102],[],11517,115,0.5,0.667,0.506,3.146729999999979
+ampVarSupport_055_Single04_C3_bumpToWarp_random_s01,[6193],"[11568, 12058]",12442,124,0.5,0.4,0.483,4.454469999999986
+ampVarSupport_056_Single04_C3_bumpToWarp_random_s02,[5957],[11344],11829,118,0.5,0.5,0.491,3.577409999999982
+ampVarSupport_057_Single04_C3_bumpToWarp_random_s03,[5999],[],11794,117,0.5,0.667,0.5,3.5368599999999906
+ampVarSupport_058_Single04_C3_blendToBump_random_s01,[6091],"[11214, 11423]",11970,119,0.5,0.4,0.487,3.7773799999999866
+ampVarSupport_059_Single04_C3_blendToBump_random_s02,[6059],"[9964, 10072, 11021, 11201]",11912,119,0.5,0.286,0.47,3.798889999999967
+ampVarSupport_060_Single04_C3_blendToBump_random_s03,[6185],[],11763,117,0.5,0.667,0.501,3.510779999999981
+ampVarSupport_061_Single04_C3_warpToBlend_random_s01,[5648],[],11917,119,0.5,0.667,0.501,3.7101099999999962
+ampVarSupport_062_Single04_C3_warpToBlend_random_s02,[5553],"[10524, 10620, 10692, 10811]",11519,115,0.5,0.286,0.478,3.1756199999999875
+ampVarSupport_063_Single04_C3_warpToBlend_random_s03,[5481],[],11527,115,0.5,0.667,0.501,3.1857799999999976
+ampVarSupport_064_Single04_C3_bumpToWarp_continuous_s01,[5261],[10082],11526,115,0.5,0.5,0.466,3.1830999999999787
+ampVarSupport_065_Single04_C3_bumpToWarp_continuous_s02,[5156],"[9994, 11203]",11518,115,0.5,0.4,0.463,3.147519999999983
+ampVarSupport_066_Single04_C3_bumpToWarp_continuous_s03,[5191],[10407],11537,115,0.5,0.5,0.473,3.1777299999999813
+ampVarSupport_067_Single04_C3_blendToBump_continuous_s01,[5167],"[9948, 10161]",11519,115,0.5,0.4,0.462,3.152980000000002
+ampVarSupport_068_Single04_C3_blendToBump_continuous_s02,[5201],"[10013, 10090, 10430, 10721]",11530,115,0.5,0.286,0.463,3.250499999999997
+ampVarSupport_069_Single04_C3_blendToBump_continuous_s03,[5210],[10005],11537,115,0.5,0.5,0.463,3.1881999999999744
+ampVarSupport_070_Single04_C3_warpToBlend_continuous_s01,[5289],"[9926, 11233, 11372]",11521,115,0.5,0.333,0.462,3.223759999999981
+ampVarSupport_071_Single04_C3_warpToBlend_continuous_s02,[5087],[10713],11496,114,0.5,0.5,0.483,3.137139999999986
+ampVarSupport_072_Single04_C3_warpToBlend_continuous_s03,[5167],[],11510,115,0.5,0.667,0.505,3.149349999999991
+ampVarSupport_073_Single05_C3_bumpToWarp_random_s01,[5837],[11352],11774,117,0.5,0.5,0.491,3.4897199999999935
+ampVarSupport_074_Single05_C3_bumpToWarp_random_s02,[5918],"[10334, 10435, 10836]",11843,118,0.5,0.333,0.473,3.6022599999999882
+ampVarSupport_075_Single05_C3_bumpToWarp_random_s03,[5575],[10722],11507,115,0.5,0.5,0.482,3.1406499999999795
+ampVarSupport_076_Single05_C3_blendToBump_random_s01,[5988],"[9989, 10994]",11742,117,0.5,0.4,0.473,3.466629999999995
+ampVarSupport_077_Single05_C3_blendToBump_random_s02,[6003],"[10241, 10326, 10975]",11633,116,0.5,0.333,0.479,3.28952999999999
+ampVarSupport_078_Single05_C3_blendToBump_random_s03,[6030],[],11957,119,0.5,0.667,0.5,3.7276799999999954
+ampVarSupport_079_Single05_C3_warpToBlend_random_s01,[5811],[10460],11815,118,0.5,0.5,0.473,3.5870999999999764
+ampVarSupport_080_Single05_C3_warpToBlend_random_s02,[5612],[],11227,112,0.5,0.667,0.5,2.7496299999999843
+ampVarSupport_081_Single05_C3_warpToBlend_random_s03,[5802],[],11253,112,0.5,0.667,0.5,2.7993199999999905
+ampVarSupport_082_Single05_C3_bumpToWarp_continuous_s01,[5148],[11187],11544,115,0.5,0.5,0.495,3.2128599999999987
+ampVarSupport_083_Single05_C3_bumpToWarp_continuous_s02,[5172],"[10564, 10819]",11520,115,0.5,0.4,0.478,3.179849999999988
+ampVarSupport_084_Single05_C3_bumpToWarp_continuous_s03,[5113],[],11525,115,0.5,0.667,0.506,3.1910299999999823
+ampVarSupport_085_Single05_C3_blendToBump_continuous_s01,[5150],[10148],11521,115,0.5,0.5,0.467,3.2255399999999854
+ampVarSupport_086_Single05_C3_blendToBump_continuous_s02,[5152],[10520],11521,115,0.5,0.5,0.477,3.2105899999999803
+ampVarSupport_087_Single05_C3_blendToBump_continuous_s03,[5183],[10927],11520,115,0.5,0.5,0.488,3.1692999999999922
+ampVarSupport_088_Single05_C3_warpToBlend_continuous_s01,[5088],[],11494,114,0.5,0.667,0.507,3.1552999999999845
+ampVarSupport_089_Single05_C3_warpToBlend_continuous_s02,[5130],[],11503,115,0.5,0.667,0.506,3.171629999999984
+ampVarSupport_090_Single05_C3_warpToBlend_continuous_s03,[5152],[10172],11536,115,0.5,0.5,0.467,3.2230299999999907
+ampVarSupport_091_BiPeak102_C3_bumpToWarp_random_s01,[5918],"[9961, 10824]",11851,118,0.5,0.4,0.467,3.6392999999999835
+ampVarSupport_092_BiPeak102_C3_bumpToWarp_random_s02,[5418],[],11592,115,0.5,0.667,0.502,3.3031799999999873
+ampVarSupport_093_BiPeak102_C3_bumpToWarp_random_s03,[5785],"[10758, 11013, 11084]",11429,114,0.5,0.333,0.487,3.0462499999999952
+ampVarSupport_094_BiPeak102_C3_blendToBump_random_s01,[5780],"[10098, 10324, 11200, 11270]",11383,113,0.5,0.286,0.477,2.979879999999985
+ampVarSupport_095_BiPeak102_C3_blendToBump_random_s02,[5984],"[10336, 10602]",11664,116,0.5,0.4,0.479,3.371549999999982
+ampVarSupport_096_BiPeak102_C3_blendToBump_random_s03,[6015],"[11416, 11508]",11723,117,0.5,0.4,0.495,3.5211499999999814
+ampVarSupport_097_BiPeak102_C3_warpToBlend_random_s01,[5521],[],11295,112,0.5,0.667,0.5,2.876449999999987
+ampVarSupport_098_BiPeak102_C3_warpToBlend_random_s02,[6073],[],12179,121,0.5,0.667,0.5,4.100269999999989
+ampVarSupport_099_BiPeak102_C3_warpToBlend_random_s03,[6026],"[10269, 10721, 10933, 11010]",11750,117,0.5,0.286,0.477,3.535249999999981
+ampVarSupport_100_BiPeak102_C3_bumpToWarp_continuous_s01,[5106],[10333],11518,115,0.5,0.5,0.472,3.1668399999999917
+ampVarSupport_101_BiPeak102_C3_bumpToWarp_continuous_s02,[5182],[],11546,115,0.5,0.667,0.505,3.2080099999999945
+ampVarSupport_102_BiPeak102_C3_bumpToWarp_continuous_s03,[5115],[],11537,115,0.5,0.667,0.506,3.2131599999999936
+ampVarSupport_103_BiPeak102_C3_blendToBump_continuous_s01,[5237],[10182],11534,115,0.5,0.5,0.468,3.170859999999989
+ampVarSupport_104_BiPeak102_C3_blendToBump_continuous_s02,[5240],[],11519,115,0.5,0.667,0.504,3.1667099999999895
+ampVarSupport_105_BiPeak102_C3_blendToBump_continuous_s03,[5230],"[10118, 10910]",11551,115,0.5,0.4,0.466,3.227669999999994
+ampVarSupport_106_BiPeak102_C3_warpToBlend_continuous_s01,[5188],[],11519,115,0.5,0.667,0.505,3.1740700000000013
+ampVarSupport_107_BiPeak102_C3_warpToBlend_continuous_s02,[5102],[],11519,115,0.5,0.667,0.507,3.165879999999992
+ampVarSupport_108_BiPeak102_C3_warpToBlend_continuous_s03,[5298],[9956],11509,115,0.5,0.5,0.463,3.132279999999988
+ampVarSupport_109_BiPeak104_C3_bumpToWarp_random_s01,[5596],"[10627, 10709]",11781,117,0.5,0.4,0.474,3.5296899999999853
+ampVarSupport_110_BiPeak104_C3_bumpToWarp_random_s02,[5379],[],10768,107,0.5,0.667,0.5,2.1146199999999937
+ampVarSupport_111_BiPeak104_C3_bumpToWarp_random_s03,[6019],"[10602, 10879]",12054,120,0.5,0.4,0.474,3.899590000000004
+ampVarSupport_112_BiPeak104_C3_blendToBump_random_s01,[5593],[10104],11401,114,0.5,0.5,0.473,3.0274899999999954
+ampVarSupport_113_BiPeak104_C3_blendToBump_random_s02,[5680],[],11301,113,0.5,0.667,0.5,2.9208999999999916
+ampVarSupport_114_BiPeak104_C3_blendToBump_random_s03,[5506],[],11596,115,0.5,0.667,0.501,3.344719999999989
+ampVarSupport_115_BiPeak104_C3_warpToBlend_random_s01,[5687],[],11776,117,0.5,0.667,0.501,3.5783099999999752
+ampVarSupport_116_BiPeak104_C3_warpToBlend_random_s02,[5729],[],11411,114,0.5,0.667,0.5,3.04412999999999
+ampVarSupport_117_BiPeak104_C3_warpToBlend_random_s03,[5677],[],11632,116,0.5,0.667,0.5,3.396749999999992
+ampVarSupport_118_BiPeak104_C3_bumpToWarp_continuous_s01,[5162],[],11529,115,0.5,0.667,0.505,3.210189999999989
+ampVarSupport_119_BiPeak104_C3_bumpToWarp_continuous_s02,[5128],[10744],11524,115,0.5,0.5,0.483,3.189629999999983
+ampVarSupport_120_BiPeak104_C3_bumpToWarp_continuous_s03,[5304],[],11552,115,0.5,0.667,0.503,3.232579999999989
+ampVarSupport_121_BiPeak104_C3_blendToBump_continuous_s01,[5107],"[10965, 11201]",11525,115,0.5,0.4,0.489,3.1800499999999827
+ampVarSupport_122_BiPeak104_C3_blendToBump_continuous_s02,[5213],[],11523,115,0.5,0.667,0.505,3.170199999999995
+ampVarSupport_123_BiPeak104_C3_blendToBump_continuous_s03,[5299],[10258],11512,115,0.5,0.5,0.47,3.1554799999999887
+ampVarSupport_124_BiPeak104_C3_warpToBlend_continuous_s01,[5178],[],11534,115,0.5,0.667,0.505,3.1714599999999837
+ampVarSupport_125_BiPeak104_C3_warpToBlend_continuous_s02,[5090],[],11524,115,0.5,0.667,0.507,3.2438999999999916
+ampVarSupport_126_BiPeak104_C3_warpToBlend_continuous_s03,[5175],[],11505,115,0.5,0.667,0.505,3.226399999999982
+ampVarSupport_127_BiPeak202_C3_bumpToWarp_random_s01,[5731],"[9977, 10053, 11487]",12126,121,0.5,0.333,0.456,4.121539999999979
+ampVarSupport_128_BiPeak202_C3_bumpToWarp_random_s02,[5777],"[10232, 10310, 10393, 10483]",11650,116,0.5,0.286,0.473,3.295869999999999
+ampVarSupport_129_BiPeak202_C3_bumpToWarp_random_s03,[5514],[],11180,111,0.5,0.667,0.5,2.6960900000000043
+ampVarSupport_130_BiPeak202_C3_blendToBump_random_s01,[5268],[11090],11220,112,0.5,0.5,0.498,2.654299999999996
+ampVarSupport_131_BiPeak202_C3_blendToBump_random_s02,[5750],"[10510, 10566]",11598,115,0.5,0.4,0.478,3.234459999999998
+ampVarSupport_132_BiPeak202_C3_blendToBump_random_s03,[5559],"[10393, 10759]",11557,115,0.5,0.4,0.474,3.158280000000006
+ampVarSupport_133_BiPeak202_C3_warpToBlend_random_s01,[5710],"[10276, 10977]",11719,117,0.5,0.4,0.471,3.3442299999999925
+ampVarSupport_134_BiPeak202_C3_warpToBlend_random_s02,[5529],"[10779, 10852, 11113, 11210, 11483]",11788,117,0.5,0.25,0.477,3.4772500000000073
+ampVarSupport_135_BiPeak202_C3_warpToBlend_random_s03,[5605],[],11473,114,0.5,0.667,0.5,3.0504200000000035
+ampVarSupport_136_BiPeak202_C3_bumpToWarp_continuous_s01,[5268],[10045],11509,115,0.5,0.5,0.465,3.0781000000000054
+ampVarSupport_137_BiPeak202_C3_bumpToWarp_continuous_s02,[5130],[],11514,115,0.5,0.667,0.506,3.048270000000002
+ampVarSupport_138_BiPeak202_C3_bumpToWarp_continuous_s03,[5116],"[10251, 10719, 10848]",11499,115,0.5,0.333,0.47,3.0574800000000084
+ampVarSupport_139_BiPeak202_C3_blendToBump_continuous_s01,[5278],"[10004, 10795, 11207, 11263]",11538,115,0.5,0.286,0.464,3.1494699999999933
+ampVarSupport_140_BiPeak202_C3_blendToBump_continuous_s02,[5226],"[9934, 10127, 10202, 10763, 11033]",11508,115,0.5,0.25,0.462,3.1379999999999977
+ampVarSupport_141_BiPeak202_C3_blendToBump_continuous_s03,[5245],"[11204, 11271, 11334]",11539,115,0.5,0.333,0.494,3.1453500000000063
+ampVarSupport_142_BiPeak202_C3_warpToBlend_continuous_s01,[5174],"[10048, 10551, 10607]",11531,115,0.5,0.333,0.464,3.1347400000000043
+ampVarSupport_143_BiPeak202_C3_warpToBlend_continuous_s02,[5155],"[10016, 10912]",11512,115,0.5,0.4,0.464,3.1324400000000012
+ampVarSupport_144_BiPeak202_C3_warpToBlend_continuous_s03,[5128],"[10213, 11092]",11541,115,0.5,0.4,0.468,3.104190000000002
+ampVarSupport_145_BiPeak204_C3_bumpToWarp_random_s01,[5882],[10659],11742,117,0.5,0.5,0.479,3.3830800000000156
+ampVarSupport_146_BiPeak204_C3_bumpToWarp_random_s02,[5384],[],11455,114,0.5,0.667,0.502,3.099959999999992
+ampVarSupport_147_BiPeak204_C3_bumpToWarp_random_s03,[6110],"[10154, 11602]",11906,119,0.5,0.4,0.474,3.7741699999999834
+ampVarSupport_148_BiPeak204_C3_blendToBump_random_s01,[5892],"[10874, 11248]",12041,120,0.5,0.4,0.476,3.961929999999979
+ampVarSupport_149_BiPeak204_C3_blendToBump_random_s02,[5505],"[10714, 10918]",11286,112,0.5,0.4,0.487,2.9146299999999803
+ampVarSupport_150_BiPeak204_C3_blendToBump_random_s03,[5751],"[10230, 10693, 10754, 10967, 11081, 12089]",12302,123,0.5,0.222,0.457,4.335409999999993
+ampVarSupport_151_BiPeak204_C3_warpToBlend_random_s01,[5524],[10773],11525,115,0.5,0.5,0.483,3.2822999999999927
+ampVarSupport_152_BiPeak204_C3_warpToBlend_random_s02,[5987],[11345],11676,116,0.5,0.5,0.494,3.50851999999999
+ampVarSupport_153_BiPeak204_C3_warpToBlend_random_s03,[5907],"[9987, 10152, 11573, 11722]",11875,118,0.5,0.286,0.467,3.762759999999985
+ampVarSupport_154_BiPeak204_C3_bumpToWarp_continuous_s01,[5095],[],11530,115,0.5,0.667,0.507,3.2588399999999833
+ampVarSupport_155_BiPeak204_C3_bumpToWarp_continuous_s02,[5301],[10378],11530,115,0.5,0.5,0.473,3.2704999999999944
+ampVarSupport_156_BiPeak204_C3_bumpToWarp_continuous_s03,[5123],[10139],11536,115,0.5,0.5,0.466,3.259089999999991
+ampVarSupport_157_BiPeak204_C3_blendToBump_continuous_s01,[5307],"[10847, 11405]",11544,115,0.5,0.4,0.484,3.208849999999983
+ampVarSupport_158_BiPeak204_C3_blendToBump_continuous_s02,[5096],[10180],11521,115,0.5,0.5,0.468,3.1944699999999875
+ampVarSupport_159_BiPeak204_C3_blendToBump_continuous_s03,[5129],[10076],11529,115,0.5,0.5,0.465,3.2022399999999793
+ampVarSupport_160_BiPeak204_C3_warpToBlend_continuous_s01,[5155],[],11543,115,0.5,0.667,0.506,3.221289999999996
+ampVarSupport_161_BiPeak204_C3_warpToBlend_continuous_s02,[5177],[10281],11549,115,0.5,0.5,0.47,3.211579999999995
+ampVarSupport_162_BiPeak204_C3_warpToBlend_continuous_s03,[5132],[10350],11532,115,0.5,0.5,0.472,3.1851799999999786
+ampVarSupport_163_Multi01_C3_bumpToWarp_random_s01,[5931],[],11386,113,0.5,0.667,0.501,3.013069999999982
+ampVarSupport_164_Multi01_C3_bumpToWarp_random_s02,[5509],"[9970, 10600]",11057,110,0.5,0.4,0.478,2.5676399999999875
+ampVarSupport_165_Multi01_C3_bumpToWarp_random_s03,[5870],[],11553,115,0.5,0.667,0.5,3.241009999999994
+ampVarSupport_166_Multi01_C3_blendToBump_random_s01,[5665],[],11356,113,0.5,0.667,0.5,2.972129999999993
+ampVarSupport_167_Multi01_C3_blendToBump_random_s02,[5891],"[11549, 11617]",11716,117,0.5,0.4,0.497,3.433899999999983
+ampVarSupport_168_Multi01_C3_blendToBump_random_s03,[5543],[],11326,113,0.5,0.667,0.5,2.9107799999999897
+ampVarSupport_169_Multi01_C3_warpToBlend_random_s01,[5821],[],12014,120,0.5,0.667,0.5,3.894209999999986
+ampVarSupport_170_Multi01_C3_warpToBlend_random_s02,[6178],[],11781,117,0.5,0.667,0.501,3.588539999999979
+ampVarSupport_171_Multi01_C3_warpToBlend_random_s03,[5779],[],11768,117,0.5,0.667,0.5,3.5893299999999817
+ampVarSupport_172_Multi01_C3_bumpToWarp_continuous_s01,[5204],[],11492,114,0.5,0.667,0.504,3.1747599999999916
+ampVarSupport_173_Multi01_C3_bumpToWarp_continuous_s02,[5115],[],11517,115,0.5,0.667,0.506,3.2454199999999886
+ampVarSupport_174_Multi01_C3_bumpToWarp_continuous_s03,[5111],[11010],11521,115,0.5,0.5,0.491,3.252519999999986
+ampVarSupport_175_Multi01_C3_blendToBump_continuous_s01,[5173],"[5712, 5578, 5352, 5242]",11529,115,0.5,0.571,0.947,3.2882699999999807
+ampVarSupport_176_Multi01_C3_blendToBump_continuous_s02,[5098],"[5721, 5325, 5801, 5259, 5465, 5609, 5867, 5193, 5543, 5395]",11523,115,0.5,0.308,0.925,3.384649999999983
+ampVarSupport_177_Multi01_C3_blendToBump_continuous_s03,[5165],[],11516,115,0.5,0.667,0.505,3.241289999999994
+ampVarSupport_178_Multi01_C3_warpToBlend_continuous_s01,[5093],[],11498,114,0.5,0.667,0.507,3.19580999999999
+ampVarSupport_179_Multi01_C3_warpToBlend_continuous_s02,[5260],[10131],11532,115,0.5,0.5,0.467,3.2048899999999865
+ampVarSupport_180_Multi01_C3_warpToBlend_continuous_s03,[5120],"[5987, 5537, 5467, 5302, 5371]",11541,115,0.5,0.25,0.91,3.281099999999981
+ampVarSupport_181_Multi02_C3_bumpToWarp_random_s01,[5537],[10481],11104,111,0.5,0.5,0.487,2.625369999999986
+ampVarSupport_182_Multi02_C3_bumpToWarp_random_s02,[6248],"[10681, 10832, 10918]",12067,120,0.5,0.333,0.48,3.9449999999999843
+ampVarSupport_183_Multi02_C3_bumpToWarp_random_s03,[5779],[],11313,113,0.5,0.667,0.5,2.9214799999999856
+ampVarSupport_184_Multi02_C3_blendToBump_random_s01,[5528],[],11514,115,0.5,0.667,0.501,3.16554999999999
+ampVarSupport_185_Multi02_C3_blendToBump_random_s02,[5863],[],11555,115,0.5,0.667,0.5,3.2752199999999885
+ampVarSupport_186_Multi02_C3_blendToBump_random_s03,[5703],"[10793, 10868]",11471,114,0.5,0.4,0.486,3.125249999999988
+ampVarSupport_187_Multi02_C3_warpToBlend_random_s01,[5655],[],11245,112,0.5,0.667,0.5,2.7767999999999904
+ampVarSupport_188_Multi02_C3_warpToBlend_random_s02,[5938],"[11199, 11265]",11600,116,0.5,0.4,0.493,3.287119999999986
+ampVarSupport_189_Multi02_C3_warpToBlend_random_s03,[5750],"[9928, 9834, 9166, 9261, 9102]",12189,121,0.5,0.25,0.484,4.090259999999987
+ampVarSupport_190_Multi02_C3_bumpToWarp_continuous_s01,[5100],[],11515,115,0.5,0.667,0.507,3.183359999999985
+ampVarSupport_191_Multi02_C3_bumpToWarp_continuous_s02,[5163],[10157],11524,115,0.5,0.5,0.467,3.179689999999987
+ampVarSupport_192_Multi02_C3_bumpToWarp_continuous_s03,[5205],[],11551,115,0.5,0.667,0.505,3.1837099999999996
+ampVarSupport_193_Multi02_C3_blendToBump_continuous_s01,[5243],"[9928, 10773]",11524,115,0.5,0.4,0.462,3.174269999999984
+ampVarSupport_194_Multi02_C3_blendToBump_continuous_s02,[5188],[],11527,115,0.5,0.667,0.505,3.2035799999999854
+ampVarSupport_195_Multi02_C3_blendToBump_continuous_s03,[5156],[],11551,115,0.5,0.667,0.506,3.2303799999999847
+ampVarSupport_196_Multi02_C3_warpToBlend_continuous_s01,[5180],"[10165, 10743]",11523,115,0.5,0.4,0.467,3.19999999999999
+ampVarSupport_197_Multi02_C3_warpToBlend_continuous_s02,[5116],[],11528,115,0.5,0.667,0.506,3.1950899999999938
+ampVarSupport_198_Multi02_C3_warpToBlend_continuous_s03,[5184],[10595],11538,115,0.5,0.5,0.478,3.213599999999995
+ampVarSupport_199_Multi03_C3_bumpToWarp_random_s01,[5725],[10556],11343,113,0.5,0.5,0.485,2.9326099999999897
+ampVarSupport_200_Multi03_C3_bumpToWarp_random_s02,[5637],"[10942, 11094, 11321]",11525,115,0.5,0.333,0.487,3.1960099999999847
+ampVarSupport_201_Multi03_C3_bumpToWarp_random_s03,[5910],[10500],11501,115,0.5,0.5,0.483,3.1731199999999933
+ampVarSupport_202_Multi03_C3_blendToBump_random_s01,[5979],[10813],11498,114,0.5,0.5,0.489,3.1738599999999897
+ampVarSupport_203_Multi03_C3_blendToBump_random_s02,[5818],[],11962,119,0.5,0.667,0.5,3.79692999999998
+ampVarSupport_204_Multi03_C3_blendToBump_random_s03,[5308],[10419],11214,112,0.5,0.5,0.481,2.7586899999999823
+ampVarSupport_205_Multi03_C3_warpToBlend_random_s01,[5675],[],11360,113,0.5,0.667,0.5,2.9860799999999914
+ampVarSupport_206_Multi03_C3_warpToBlend_random_s02,[6237],[11318],12205,122,0.5,0.5,0.485,4.158579999999986
+ampVarSupport_207_Multi03_C3_warpToBlend_random_s03,[5854],[10878],11428,114,0.5,0.5,0.49,3.048659999999995
+ampVarSupport_208_Multi03_C3_bumpToWarp_continuous_s01,[5103],[11264],11526,115,0.5,0.5,0.498,3.191659999999988
+ampVarSupport_209_Multi03_C3_bumpToWarp_continuous_s02,[5179],[],11510,115,0.5,0.667,0.505,3.1622099999999818
+ampVarSupport_210_Multi03_C3_bumpToWarp_continuous_s03,[5216],"[10949, 11119]",11548,115,0.5,0.4,0.487,3.2350999999999845
+ampVarSupport_211_Multi03_C3_blendToBump_continuous_s01,[5127],[10353],11524,115,0.5,0.5,0.472,3.1933799999999937
+ampVarSupport_212_Multi03_C3_blendToBump_continuous_s02,[5111],[],11528,115,0.5,0.667,0.506,3.195639999999983
+ampVarSupport_213_Multi03_C3_blendToBump_continuous_s03,[5104],[],11501,115,0.5,0.667,0.506,3.1491799999999883
+ampVarSupport_214_Multi03_C3_warpToBlend_continuous_s01,[5101],[10387],11509,115,0.5,0.5,0.473,3.179869999999979
+ampVarSupport_215_Multi03_C3_warpToBlend_continuous_s02,[5195],[],11522,115,0.5,0.667,0.505,3.2032999999999836
+ampVarSupport_216_Multi03_C3_warpToBlend_continuous_s03,[5300],[11267],11537,115,0.5,0.5,0.496,3.226329999999989
+ampVarSupport_217_Multi04_C3_bumpToWarp_random_s01,[5825],"[10097, 10832]",11627,116,0.5,0.4,0.472,3.3346499999999857
+ampVarSupport_218_Multi04_C3_bumpToWarp_random_s02,[5674],[],11670,116,0.5,0.667,0.5,3.3853899999999824
+ampVarSupport_219_Multi04_C3_bumpToWarp_random_s03,[5772],[],11456,114,0.5,0.667,0.5,3.0705599999999897
+ampVarSupport_220_Multi04_C3_blendToBump_random_s01,[5901],[],11736,117,0.5,0.667,0.5,3.5111899999999854
+ampVarSupport_221_Multi04_C3_blendToBump_random_s02,[5784],[10567],11869,118,0.5,0.5,0.473,3.6686199999999887
+ampVarSupport_222_Multi04_C3_blendToBump_random_s03,[5924],[10852],11742,117,0.5,0.5,0.483,3.4972799999999835
+ampVarSupport_223_Multi04_C3_warpToBlend_random_s01,[5678],[9952],11798,117,0.5,0.5,0.463,3.570549999999984
+ampVarSupport_224_Multi04_C3_warpToBlend_random_s02,[5937],"[11204, 11365]",11912,119,0.5,0.4,0.486,3.744509999999981
+ampVarSupport_225_Multi04_C3_warpToBlend_random_s03,[6104],[10808],12004,120,0.5,0.5,0.48,3.8727999999999794
+ampVarSupport_226_Multi04_C3_bumpToWarp_continuous_s01,[5185],[],11537,115,0.5,0.667,0.505,3.2014999999999874
+ampVarSupport_227_Multi04_C3_bumpToWarp_continuous_s02,[5124],"[9946, 10605, 11263]",11529,115,0.5,0.333,0.461,3.162439999999985
+ampVarSupport_228_Multi04_C3_bumpToWarp_continuous_s03,[5214],[],11517,115,0.5,0.667,0.504,3.1789599999999916
+ampVarSupport_229_Multi04_C3_blendToBump_continuous_s01,[5103],[],11517,115,0.5,0.667,0.506,3.151069999999987
+ampVarSupport_230_Multi04_C3_blendToBump_continuous_s02,[5118],[11397],11537,115,0.5,0.5,0.502,3.227529999999985
+ampVarSupport_231_Multi04_C3_blendToBump_continuous_s03,[5110],[10722],11551,115,0.5,0.5,0.482,3.224539999999985
+ampVarSupport_232_Multi04_C3_warpToBlend_continuous_s01,[5185],[],11518,115,0.5,0.667,0.505,3.166109999999992
+ampVarSupport_233_Multi04_C3_warpToBlend_continuous_s02,[5272],"[10330, 10582]",11546,115,0.5,0.4,0.471,3.1574599999999946
+ampVarSupport_234_Multi04_C3_warpToBlend_continuous_s03,[5308],[],11509,115,0.5,0.667,0.503,3.066700000000002

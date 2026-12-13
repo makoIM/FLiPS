@@ -1,0 +1,9 @@
+function yes = FLiPS_isTXTBenchmark(DataSetName)
+% Standard, repetition, upsampling, noise and the three real datasets use TXT + metadata.
+% Controllability datasets also use TXT + metadata.
+% Other datasets retain the existing MAT-file input path.
+    yes = ~isempty(regexp(char(DataSetName), ...
+        '^(FLOSS|UCR)([2-5]|_up(4|9|14|19|24)|_noise(0\.5|1|2|3|4|5|10))?$', 'once')) || ...
+        any(strcmp(char(DataSetName),{'mHealth','MIT-BIH-Arr','MIT-BIH-VE'})) || ...
+        ~isempty(regexp(char(DataSetName), '^Controllability_(Amp|Supp|Dynamics)_(shapeGT|attrGT)$', 'once'));
+end

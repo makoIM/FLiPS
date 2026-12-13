@@ -1,0 +1,14 @@
+name,true_cps,found_cps,ts_length,Window_size,margin,alpha,f1_score,covering_score,RunTime
+q1DurationExact_001_Single01,,"[1997,10324]",12528,NaN,125,0.5,0.5,0.665,0.9286841
+q1DurationExact_002_Single02,,"[1985,10368]",12528,NaN,125,0.5,0.5,0.669,0.8582411
+q1DurationExact_003_Single03,,"[2009,10349]",12528,NaN,125,0.5,0.5,0.666,0.8389795
+q1DurationExact_004_Single04,,"[1989,10368]",12528,NaN,125,0.5,0.5,0.669,0.969299
+q1DurationExact_005_Single05,,"[2005,10341]",12528,NaN,125,0.5,0.5,0.665,0.9987654
+q1DurationExact_006_BiPeak102,,"[2018,10379]",12528,NaN,125,0.5,0.5,0.667,0.6136407
+q1DurationExact_007_BiPeak104,,"[2013,10368]",12528,NaN,125,0.5,0.5,0.667,1.0796147
+q1DurationExact_008_BiPeak202,,"[1983,10368]",12528,NaN,125,0.5,0.5,0.669,1.3176863
+q1DurationExact_009_BiPeak204,,"[2007,10368]",12528,NaN,125,0.5,0.5,0.667,1.6067259
+q1DurationExact_010_Multi01,,"[1983,10368]",12528,NaN,125,0.5,0.5,0.669,0.9248628
+q1DurationExact_011_Multi02,,"[1983,10368]",12528,NaN,125,0.5,0.5,0.669,0.7105577
+q1DurationExact_012_Multi03,,"[1996,10368]",12528,NaN,125,0.5,0.5,0.668,0.7522132
+q1DurationExact_013_Multi04,,"[1983,10295]",12528,NaN,125,0.5,0.5,0.663,0.9130678

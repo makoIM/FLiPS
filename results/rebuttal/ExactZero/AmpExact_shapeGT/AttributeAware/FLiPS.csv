@@ -1,0 +1,14 @@
+name,true_cps,found_cps,ts_length,Window_size,margin,alpha,f1_score,covering_score,RunTime
+q1AmpExact_001_Single01,,[2880],11520,NaN,115,0.5,0.667,0.75,0.668942
+q1AmpExact_002_Single02,,,11520,NaN,115,0.5,1,1,0.4660206
+q1AmpExact_003_Single03,,[2880],11520,NaN,115,0.5,0.667,0.75,0.7143497
+q1AmpExact_004_Single04,,[2880],11520,NaN,115,0.5,0.667,0.75,0.6105004
+q1AmpExact_005_Single05,,[8642],11520,NaN,115,0.5,0.667,0.75,0.5404591
+q1AmpExact_006_BiPeak102,,"[2882,8654]",11520,NaN,115,0.5,0.5,0.501,0.5701541
+q1AmpExact_007_BiPeak104,,,11520,NaN,115,0.5,1,1,0.7725529
+q1AmpExact_008_BiPeak202,,,11520,NaN,115,0.5,1,1,0.7876537
+q1AmpExact_009_BiPeak204,,,11520,NaN,115,0.5,1,1,0.6850947
+q1AmpExact_010_Multi01,,[1802],11520,NaN,115,0.5,0.667,0.844,0.9201233
+q1AmpExact_011_Multi02,,,11520,NaN,115,0.5,1,1,0.6433595
+q1AmpExact_012_Multi03,,[6629],11520,NaN,115,0.5,0.667,0.575,0.9356447
+q1AmpExact_013_Multi04,,,11520,NaN,115,0.5,1,1,0.8263461

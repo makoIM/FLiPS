@@ -1,0 +1,30 @@
+# Local downloads, generated results and Python environments
+/original/
+/output/
+/datasets_mat/
+/data_submission/
+/private_noise/
+/.venv_realdata/
+/.venv/
+__pycache__/
+*.pyc
+
+# Locally prepared third-party datasets (keep synthetic controllability data)
+/data/FLOSS/
+/data/UCR/
+/data/FLOSS[2-5]/
+/data/UCR[2-5]/
+/data/FLOSS_noise*/
+/data/UCR_noise*/
+/data/FLOSS_up*/
+/data/UCR_up*/
+/data/mHealth/
+/data/MIT-BIH-Arr/
+/data/MIT-BIH-VE/
+
+# Local editor and MATLAB temporary files
+*.asv
+*.m~
+*.swp
+.DS_Store
+Thumbs.db
